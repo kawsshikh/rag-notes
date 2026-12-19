@@ -1,4 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: SPL Docs
-  structure: []
+  structure:
+    - type: space
+      key: space-1
+      title: RAG
+      path: rag
+      default: true
+      content:
+        directory: null
